@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><script type="text/javascript" src="/___vscode_livepreview_injected_script"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Asseto is a marketing agency helping speakers, podcasters, creators, and public figures scale authority through YouTube SEO, branding, paid growth, and social media systems."
+    />
+    <title>Asseto | Strategic YouTube & Digital Growth Agency</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Asseto home">
+        <img class="brand-logo" src="assets/asseto-logo.svg" alt="Asseto" />
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#services">Services</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Asseto marketing agency">
+        <img
+          class="hero-bg"
+          src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2400&q=85"
+          alt=""
+          aria-hidden="true"
+        />
+        <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Marketing Agency For Authority-Led Brands</p>
+          <h1>Asseto</h1>
+          <p class="hero-line">Strategic YouTube & Digital Growth for Personal Brands</p>
+          <p class="hero-copy">
+            YouTube SEO, re-optimization, branding, targeted ads, and social media management under one strategic growth system.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#portfolio">View Portfolio</a>
+            <a class="button button-secondary" href="#contact">Get a Free Channel Audit</a>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="trust section reveal" aria-labelledby="trust-title">
+        <div class="section-heading">
+          <p class="eyebrow">Worked With Creators & Brands</p>
+          <h2 id="trust-title">Proof that strategy changes the curve.</h2>
+        </div>
+
+        <div class="proof-grid">
+          <article class="metric">
+            <span class="metric-label">Subscriber Growth</span>
+            <strong data-count="5000" data-prefix="5K+">5K+</strong>
+            <p>From low traction to a channel with authority signals and repeatable content structure.</p>
+          </article>
+          <article class="metric">
+            <span class="metric-label">Video Library</span>
+            <strong data-count="200" data-suffix="+">200+</strong>
+            <p>Metadata, titles, descriptions, chapters, cards, and end screens reworked for search intent.</p>
+          </article>
+          <article class="metric">
+            <span class="metric-label">Before / After</span>
+            <strong data-count="4" data-suffix="x">4x</strong>
+            <p>Engagement improvements across optimized uploads, thumbnails, and audience targeting.</p>
+          </article>
+        </div>
+
+        <div class="analytics-strip" aria-label="Analytics samples">
+          <div class="analytics-card">
+            <span>Before</span>
+            <div class="bar-chart" style="--a: 32%; --b: 44%; --c: 28%; --d: 39%">
+              <span></span>
+              <span></span>
+            </div>
+            <p>Low engagement, weak search signals, inconsistent visual identity.</p>
+          </div>
+          <div class="analytics-card accent-card">
+            <span>After</span>
+            <div class="bar-chart" style="--a: 66%; --b: 78%; --c: 88%; --d: 72%">
+              <span></span>
+              <span></span>
+            </div>
+            <p>Sharper positioning, optimized metadata, targeted promotion, clearer content journey.</p>
+          </div>
+          <div class="meeting-card">
+            <img
+              src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80"
+              alt="Remote strategy meeting workspace"
+            />
+            <div>
+              <span>Strategy Calls</span>
+              <p>Audit-based consulting with execution plans for creators, speakers, and consultants.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews section reveal" id="reviews" aria-labelledby="reviews-title">
+        <div class="reviews-heading">
+          <p class="eyebrow">Client Reviews</p>
+          <h2 id="reviews-title">What clients say about the work.</h2>
+          <p>Real feedback from creators and brands who needed clearer strategy, stronger positioning, and better growth systems.</p>
+        </div>
+
+        <div class="review-summary" aria-label="Review summary">
+          <div>
+            <strong>4.9 / 5</strong>
+            <span>Average Rating</span>
+          </div>
+          <div>
+            <strong>20+</strong>
+            <span>Review Slots Ready</span>
+          </div>
+          <div>
+            <strong>99%</strong>
+            <span>Satisfaction Focus</span>
+          </div>
+        </div>
+
+        <button class="button button-primary review-toggle" type="button" aria-expanded="false" aria-controls="reviewGrid" data-review-toggle>
+          Show Client Reviews
+        </button>
+
+        <div class="review-grid" id="reviewGrid" hidden data-review-grid>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar">JS</span>
+              <div>
+                <h3>James Carter</h3>
+                <p>Speaker Brand</p>
+              </div>
+            </div>
+            <strong class="review-rating">5 / 5</strong>
+            <p>The audit gave our channel a clear structure. Titles, thumbnails, and uploads finally started working together.</p>
+          </article>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar">JL</span>
+              <div>
+                <h3>Jenny Lee</h3>
+                <p>Podcast Team</p>
+              </div>
+            </div>
+            <strong class="review-rating">5 / 5</strong>
+            <p>Asseto made the growth process easier to understand and gave us a repeatable system for every episode.</p>
+          </article>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar">MT</span>
+              <div>
+                <h3>Michael Thompson</h3>
+                <p>Consulting Brand</p>
+              </div>
+            </div>
+            <strong class="review-rating">5 / 5</strong>
+            <p>The mix of SEO, branding, and ads helped us make smarter decisions and reach the right audience faster.</p>
+          </article>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar">AR</span>
+              <div>
+                <h3>Ava Rahman</h3>
+                <p>Creator Partner</p>
+              </div>
+            </div>
+            <strong class="review-rating">5 / 5</strong>
+            <p>The re-optimization plan showed exactly what to fix first and what could wait. That clarity saved weeks.</p>
+          </article>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar">DK</span>
+              <div>
+                <h3>Daniel Kim</h3>
+                <p>Business Coach</p>
+              </div>
+            </div>
+            <strong class="review-rating">5 / 5</strong>
+            <p>Our channel moved from random uploads to a real content system with better positioning and cleaner analytics.</p>
+          </article>
+          <article class="review-card">
+            <div class="review-person">
+              <span class="review-avatar">NS</span>
+              <div>
+                <h3>Nadia Stone</h3>
+                <p>Public Figure</p>
+              </div>
+            </div>
+            <strong class="review-rating">5 / 5</strong>
+            <p>The strategy helped us connect authority content, social posts, and paid promotion into one consistent path.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="services section reveal" id="services" aria-labelledby="services-title">
+        <div class="section-heading wide">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">We don't just upload videos. We build scalable growth systems.</h2>
+          <p>
+            Asseto connects optimization, creative direction, paid growth, and brand positioning so every channel touchpoint works toward authority.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card service-large">
+            <span class="service-code">YT</span>
+            <h3>YouTube Management</h3>
+            <p>Complete channel optimization for search, retention, discovery, and brand trust.</p>
+            <ul>
+              <li>YouTube SEO</li>
+              <li>Channel Re-Optimization</li>
+              <li>Video Ranking Strategy</li>
+              <li>Metadata Optimization</li>
+              <li>Keyword Research</li>
+              <li>CTR Improvement</li>
+              <li>Watch Time Strategy</li>
+              <li>Thumbnail Strategy</li>
+              <li>Channel Branding</li>
+              <li>Audience Analysis</li>
+              <li>Competitor Research</li>
+              <li>Video Structure Consulting</li>
+              <li>Chapters, Cards, End Screens</li>
+              <li>Upload Optimization</li>
+              <li>Growth Strategy</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-code">AD</span>
+            <h3>YouTube Ads & Promotion</h3>
+            <p>Paid campaigns built around audience quality, funnel intent, and channel momentum.</p>
+            <ul>
+              <li>Targeted Ads</li>
+              <li>Audience Targeting</li>
+              <li>YouTube Ads Campaigns</li>
+              <li>Retargeting</li>
+              <li>Traffic Strategy</li>
+              <li>Video Promotion</li>
+              <li>Organic + Paid Growth Mix</li>
+              <li>Conversion Optimization</li>
+              <li>Broad Reach Campaigns</li>
+              <li>Awareness Campaigns</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-code">SM</span>
+            <h3>Social Media Management</h3>
+            <p>Social systems for personal brands that need consistent visibility and better audience recall.</p>
+            <ul>
+              <li>Instagram Growth</li>
+              <li>Reels Optimization</li>
+              <li>TikTok Strategy</li>
+              <li>LinkedIn Branding</li>
+              <li>Facebook Page Management</li>
+              <li>Content Scheduling</li>
+              <li>Audience Engagement</li>
+              <li>Personal Brand Positioning</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-code">BR</span>
+            <h3>Branding & Design</h3>
+            <p>Visual assets that make your expertise recognizable before the first word is spoken.</p>
+            <ul>
+              <li>Thumbnail Design</li>
+              <li>YouTube Branding</li>
+              <li>Banner Design</li>
+              <li>Social Media Graphics</li>
+              <li>Visual Identity</li>
+              <li>Creator Branding</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-code">WD</span>
+            <h3>Website Development</h3>
+            <p>Fast, polished websites and landing pages for authority, booking, and lead capture.</p>
+            <ul>
+              <li>Personal Brand Websites</li>
+              <li>Portfolio Websites</li>
+              <li>Podcast Websites</li>
+              <li>Funnel Landing Pages</li>
+              <li>Business Websites</li>
+              <li>Booking Systems</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-code">VE</span>
+            <h3>Video Editing</h3>
+            <p>Retention-aware editing for long-form authority content and short-form distribution.</p>
+            <ul>
+              <li>Podcast Editing</li>
+              <li>Short-form Reels</li>
+              <li>YouTube Long-form Editing</li>
+              <li>Motion Graphics</li>
+              <li>Retention-based Editing</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="audience section reveal" aria-labelledby="audience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Who We Work With</p>
+          <h2 id="audience-title">Built for voices that need authority, not noise.</h2>
+        </div>
+
+        <div class="audience-grid">
+          <span>Motivational Speakers</span>
+          <span>Podcasters</span>
+          <span>Business Strategists</span>
+          <span>Public Figures</span>
+          <span>Coaches & Consultants</span>
+          <span>Authors</span>
+          <span>Real Estate Experts</span>
+          <span>Financial Advisors</span>
+          <span>Personal Brands</span>
+          <span>Entrepreneurs</span>
+          <span>+etc.</span>
+        </div>
+      </section>
+
+      <section class="case-studies section reveal" id="case-studies" aria-labelledby="case-title">
+        <div class="section-heading wide">
+          <p class="eyebrow">Case Studies</p>
+          <h2 id="case-title">From under-positioned content to authority-building growth.</h2>
+        </div>
+
+        <div class="case-layout">
+          <article class="case-panel">
+            <span class="case-tag">Speaker Channel</span>
+            <h3>160 subscribers to 5K+ with channel repositioning.</h3>
+            <div class="case-steps">
+              <div>
+                <span>Client Problem</span>
+                <p>Strong speaking clips, weak discoverability, inconsistent titles, and no clear viewer journey.</p>
+              </div>
+              <div>
+                <span>What We Optimized</span>
+                <p>Channel structure, keyword clusters, thumbnails, metadata, upload system, and end screen paths.</p>
+              </div>
+              <div>
+                <span>Strategy Used</span>
+                <p>Search-led topic mapping plus paid awareness to validate audiences and accelerate traction.</p>
+              </div>
+              <div>
+                <span>Results</span>
+                <p>Subscriber base crossed 5K+, engagement improved, and the channel gained a cleaner authority position.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-panel case-visual">
+            <span class="case-tag">Podcast Growth</span>
+            <img
+              src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1200&q=80"
+              alt="Podcast microphone setup"
+            />
+            <div class="result-line">
+              <strong>Low Engagement</strong>
+              <span></span>
+              <strong>Optimized Growth</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="portfolio section" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="section-heading wide">
+          <p class="eyebrow">Portfolio Showcase</p>
+          <h2 id="portfolio-title">A content system across search, brand, media, and conversion.</h2>
+        </div>
+
+        <div class="portfolio-controls" aria-label="Portfolio filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="youtube">YouTube</button>
+          <button class="filter-button" type="button" data-filter="branding">Branding</button>
+          <button class="filter-button" type="button" data-filter="web">Websites</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-item" data-category="youtube">
+            <img
+              src="assets/Youtube.png"
+              alt="YouTube growth chart with rising arrow and audience indicators"
+            />
+            <h3>YouTube Growth Strategy</h3>
+            <p>Search intent, metadata quality, retention risks, and channel momentum mapped into one execution plan.</p>
+          </article>
+          <article class="portfolio-item" data-category="branding">
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+              alt="Creative analytics workspace"
+            />
+            <h3>Thumbnail & Visual Identity System</h3>
+            <p>Recognition-led thumbnail directions, channel banner systems, and reusable social graphics.</p>
+          </article>
+          <article class="portfolio-item" data-category="web">
+            <img
+              src="https://images.unsplash.com/photo-1483058712412-4245e9b90334?auto=format&fit=crop&w=1200&q=80"
+              alt="Website development workspace"
+            />
+            <h3>Authority Website Funnel</h3>
+            <p>A portfolio and booking flow designed for consultants, speakers, and public-facing experts.</p>
+          </article>
+        </div>
+
+        <div class="proof-showcase" aria-label="Work proof screenshots">
+          <figure class="proof-shot proof-featured">
+            <img src="assets/proof-engagements.jpeg" alt="Performance overview showing 2,301,416 post engagements" />
+            <figcaption>2.3M+ post engagements with optimized campaign activity.</figcaption>
+          </figure>
+          <figure class="proof-shot">
+            <img src="assets/proof-thruplays.jpeg" alt="Performance overview showing 595,604 ThruPlays" />
+            <figcaption>595K+ ThruPlays generated through paid promotion.</figcaption>
+          </figure>
+          <figure class="proof-shot">
+            <img src="assets/proof-messages-3009.jpeg" alt="Performance overview showing 3,009 messaging conversations started" />
+            <figcaption>3,009 messaging conversations started.</figcaption>
+          </figure>
+          <figure class="proof-shot">
+            <img src="assets/proof-messages-3477.jpeg" alt="Performance overview showing 3,477 messaging conversations started" />
+            <figcaption>3,477 messaging conversations started from campaign traffic.</figcaption>
+          </figure>
+          <figure class="proof-shot">
+            <img src="assets/aboutseo.png" alt="Performance of SEO" />
+            <figcaption >Youtube SEO results.</figcaption>
+          </figure>
+            <figure class="proof-shot">
+            <img src="assets/some seo.png" alt="Google Ads dashboard proof showing clicks, impressions, calls, and CPC" />
+            <figcaption></figcaption>
+          </figure>
+          <figure class="proof-shot">
+            <img src="assets/proof-google-ads.jpeg" alt="Google Ads dashboard proof showing clicks, impressions, calls, and CPC" />
+            <figcaption>Google Ads proof with clicks, impressions, calls, and CPC data.</figcaption>
+          </figure>
+        
+        </div>
+      </section>
+
+      <section class="about section reveal" id="about" aria-labelledby="about-title">
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80"
+            alt="Premium agency workspace"
+          />
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">About Asseto</p>
+          <h2 id="about-title">Growth strategy for creators who need a sharper market position.</h2>
+          <p>
+            Asseto helps creators and personal brands scale authority through strategic YouTube optimization, branding, and digital growth systems.
+          </p>
+          <p>
+            The work combines 3+ years of execution experience, a deep re-optimization process, AI-assisted consulting, creator economy insight, and hands-on campaign delivery.
+          </p>
+          <div class="about-stats">
+            <span>3+ Years Experience</span>
+            <span>Strategy + Execution</span>
+            <span>AI-Assisted Consulting</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section reveal" aria-labelledby="process-title">
+        <div class="section-heading">
+          <p class="eyebrow">Process</p>
+          <h2 id="process-title">A clear path from audit to scale.</h2>
+        </div>
+        <ol class="process-list">
+          <li>
+            <span>01</span>
+            <strong>Audit</strong>
+          </li>
+          <li>
+            <span>02</span>
+            <strong>Strategy</strong>
+          </li>
+          <li>
+            <span>03</span>
+            <strong>Optimization</strong>
+          </li>
+          <li>
+            <span>04</span>
+            <strong>Branding</strong>
+          </li>
+          <li>
+            <span>05</span>
+            <strong>Promotion</strong>
+          </li>
+          <li>
+            <span>06</span>
+            <strong>Scale</strong>
+          </li>
+        </ol>
+      </section>
+
+      <section class="final-cta section reveal" aria-labelledby="cta-title">
+        <div>
+          <p class="eyebrow">Free Channel Audit</p>
+          <h2 id="cta-title">Ready to scale your brand with a smarter content system?</h2>
+          <p>Start with a focused audit of your YouTube channel, positioning, thumbnails, metadata, and promotion opportunities.</p>
+        </div>
+        <a class="button button-primary" href="#contact">Get a Free YouTube Channel Audit</a>
+      </section>
+
+      <section class="contact section reveal" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Request your audit.</h2>
+          <p>Share your channel, current challenge, and the outcome you want. Asseto will review the opportunity and map the next move.</p>
+          <div class="contact-links">
+            <a href="mailto:assetomarketing@gmail.com">assetomarketing@gmail.com</a>
+          </div>
+        </div>
+
+        <form class="contact-form" data-contact-form>
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label>
+            YouTube or Social Link
+            <input type="url" name="channel" placeholder="https://" required />
+          </label>
+          <label>
+            What do you want to improve?
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Request Audit</button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Asseto - YouTube SEO, Branding, Ads & Digital Growth.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
